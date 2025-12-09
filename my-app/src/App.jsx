@@ -12,6 +12,7 @@ import ContactForm from './components/ContactForm';
 import ServiceLocations from './components/ServiceLocations';
 import Footer from './components/Footer';
 import { Toaster } from './ui/toaster';
+import PricingSection from './components/PricingSection';
 
 function App() {
   return (
@@ -27,8 +28,9 @@ function App() {
         <Services />
         <AboutUs />
         <WhyChooseUs />
+        <PricingSection/>
         <Testimonials />
-        <Gallery />
+        {/* <Gallery /> */}
         <ContactForm />
         <ServiceLocations />
         <Footer />

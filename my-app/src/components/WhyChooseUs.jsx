@@ -52,9 +52,7 @@ const WhyChooseUs = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="inline-block bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-4 py-2 rounded-full text-sm font-medium mb-4">
-            Why Choose Us
-          </span>
+          
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
             What Makes Us <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">Different</span>
           </h2>
@@ -66,34 +64,37 @@ const WhyChooseUs = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {reasons.map((reason, index) => (
             <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              whileHover={{ scale: 1.05 }}
-              className="relative group"
-            >
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 p-8 border border-gray-100 h-full">
-                {/* Gradient Background Effect */}
-                <div className={`absolute inset-0 bg-gradient-to-br ${reason.color} opacity-0 group-hover:opacity-5 rounded-2xl transition-opacity duration-300`}></div>
+  key={index}
+  initial={{ opacity: 0, y: 50 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.6, delay: index * 0.1 }}
+  whileHover={{ scale: 1.05 }}
+  className="relative group"
+>
+  <div className="rounded-2xl shadow-lg transition-all duration-500 p-8 border border-gray-100 h-full 
+                  bg-white group-hover:bg-[#003049] group-hover:border-[#003049] text-center">
+    
+    {/* Icon */}
+    <div className={`inline-block p-4 rounded-xl mb-6 shadow-lg transition-all duration-500 
+                    bg-gradient-to-br ${reason.color} group-hover:bg-white mx-auto`}>
+      {React.createElement(reason.icon, {
+        className:
+          "w-8 h-8 text-white group-hover:text-[#003049] transition-colors duration-500"
+      })}
+    </div>
 
-                {/* Icon */}
-                <div className={`inline-block p-4 bg-gradient-to-br ${reason.color} rounded-xl mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
-                  {React.createElement(reason.icon, {
-                    className: "w-8 h-8 text-white"
-                  })}
-                </div>
+    {/* Content */}
+    <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-white transition-all duration-500">
+      {reason.title}
+    </h3>
+    <p className="text-gray-600 leading-relaxed group-hover:text-gray-200 transition-all duration-500">
+      {reason.description}
+    </p>
+  </div>
+</motion.div>
 
-                {/* Content */}
-                <h3 className="text-xl font-bold text-gray-900 mb-3">
-                  {reason.title}
-                </h3>
-                <p className="text-gray-600 leading-relaxed">
-                  {reason.description}
-                </p>
-              </div>
-            </motion.div>
+
           ))}
         </div>
       </div>

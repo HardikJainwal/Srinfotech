@@ -11,7 +11,7 @@ const AboutUs = () => {
   ];
 
   return (
-    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#003049]">
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -21,16 +21,14 @@ const AboutUs = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="inline-block bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-4 py-2 rounded-full text-sm font-medium mb-4">
-              About Us
-            </span>
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
-              Your Trusted <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">Tech Partner</span>
+            
+            <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
+              We’re Laptop Repair Experts in  <span className="bg-gradient-to-r from-blue-500 to-cyan-300 bg-clip-text text-transparent">Gurgaon, Noida & Delhi NCR</span>
             </h2>
-            <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+            <p className="text-lg text-gray-100 mb-6 leading-relaxed">
               With over 10 years of experience in the tech service industry, TechCare Solutions has been the go-to choice for businesses and individuals across Delhi NCR and Gurgaon. We specialize in providing comprehensive IT solutions that keep your technology running smoothly.
             </p>
-            <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+            <p className="text-lg text-gray-200 mb-8 leading-relaxed">
               Our team of certified technicians is dedicated to delivering fast, reliable, and affordable services. From laptop repairs to complete CCTV installations, we handle it all with expertise and care.
             </p>
 
@@ -55,7 +53,7 @@ const AboutUs = () => {
                       <p className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent mb-1">
                         {stat.value}
                       </p>
-                      <p className="text-sm text-gray-600">{stat.label}</p>
+                      <p className="text-sm text-gray-900">{stat.label}</p>
                     </div>
                   </div>
                 </motion.div>
@@ -71,33 +69,23 @@ const AboutUs = () => {
             transition={{ duration: 0.6 }}
             className="relative"
           >
-            <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-3xl transform -rotate-6 opacity-20"></div>
-              <img alt="TechCare Solutions team of expert technicians" className="relative rounded-3xl shadow-2xl w-full h-auto" src="https://images.unsplash.com/photo-1681184025442-1517cb9319c1" />
-              
-              {/* Floating Badge */}
-              <motion.div
-                animate={{
-                  y: [0, -10, 0],
-                }}
-                transition={{
-                  duration: 3,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-                className="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-2xl p-6"
-              >
-                <div className="flex items-center space-x-3">
-                  <div className="p-3 bg-gradient-to-br from-green-600 to-teal-500 rounded-lg">
-                    <Award className="w-8 h-8 text-white" />
-                  </div>
-                  <div>
-                    <p className="text-2xl font-bold text-gray-900">10+</p>
-                    <p className="text-sm text-gray-600">Years Excellence</p>
-                  </div>
-                </div>
-              </motion.div>
-            </div>
+           <div className="relative">
+  <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-3xl transform -rotate-6 opacity-20"></div>
+
+  <img
+    alt="TechCare Solutions team of expert technicians"
+    className="
+      relative rounded-3xl shadow-2xl w-full 
+      h-[260px] object-cover           /* Mobile */
+      sm:h-[300px]                     /* Tablets */
+      md:h-[350px]                     /* Medium screens */
+      lg:h-[540px]                     /* Large screens */
+    "
+    src="https://images.unsplash.com/photo-1681184025442-1517cb9319c1"
+  />
+</div>
+
+
           </motion.div>
         </div>
       </div>

@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Phone, Mail, MapPin, Facebook, Twitter, Instagram, Linkedin, Youtube } from 'lucide-react';
 import { useToast } from '../ui/use-toast';
+import Logo from "../assets/Logo.jpeg"
 
 const Footer = () => {
   const { toast } = useToast();
@@ -51,14 +52,20 @@ const Footer = () => {
             transition={{ duration: 0.6 }}
           >
             <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">TC</span>
-              </div>
-              <div>
-                <span className="text-xl font-bold">TechCare</span>
-                <p className="text-xs text-gray-400">Solutions</p>
-              </div>
-            </div>
+  <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-blue-600 to-cyan-500 p-1">
+    <img 
+      src={Logo}
+      alt="TechCare Logo"
+      className="w-full h-full rounded-md object-cover"
+    />
+  </div>
+
+  <div>
+    <span className="text-xl font-bold">SRinfoTech</span>
+    <p className="text-xs text-gray-400">Solutions</p>
+  </div>
+</div>
+
             <p className="text-gray-400 text-sm mb-4">
               Your trusted partner for all tech services. Professional, reliable, and affordable solutions for your technology needs.
             </p>

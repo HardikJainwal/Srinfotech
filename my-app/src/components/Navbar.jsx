@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Menu, X, Phone, Mail } from 'lucide-react';
+import Logo from "../assets/Logo.jpeg"
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -37,19 +38,27 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            className="flex items-center space-x-3"
-          >
-            <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-lg flex items-center justify-center shadow-lg">
-              <span className="text-white font-bold text-xl">TC</span>
-            </div>
-            <div className="hidden sm:block">
-              <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
-                TechCare
-              </span>
-              <p className="text-xs text-gray-600">Solutions</p>
-            </div>
-          </motion.div>
+  whileHover={{ scale: 1.05 }}
+  className="flex items-center space-x-3"
+>
+  {/* Logo Image */}
+  <div className="w-12 h-12 rounded-lg flex items-center justify-center overflow-hidden shadow-lg">
+    <img 
+      src={Logo}
+      alt="Logo" 
+      className="w-full h-full object-contain"
+    />
+  </div>
+
+  {/* Brand Text */}
+  <div className="hidden sm:block">
+    <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
+      SRinfoTech
+    </span>
+    <p className="text-xs text-gray-600">Solutions</p>
+  </div>
+</motion.div>
+
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-8">
