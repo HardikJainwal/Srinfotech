@@ -1,173 +1,124 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Button } from "../ui/button";
-import { useToast } from "../ui/toast";
-import laptopImg from "../assets/laptop-repair.webp";
-import macbookImg from "../assets/macbook-repair.webp";
-import printerImg from "../assets/printer-repair.webp";
-import desktopImg from "../assets/allin-one-repair.webp";
+import { Laptop, Smartphone, Monitor, ArrowRight } from "lucide-react";
 
 const Services = () => {
-  const { toast } = useToast();
-
   const services = [
     {
-      image: laptopImg,
-      title: "Laptop Repair",
+      title: "Laptop Solutions",
       description:
-        "Expert diagnostics and repair for all laptop brands including screen, keyboard, battery issues and more.",
-      features: [
-        "Screen Replacement",
-        "Keyboard Fix",
-        "Data Recovery",
-        "SSD / RAM Upgrade",
+        "Professional repair and upgrade services for all laptop brands.",
+      price: "₹800",
+      icon: Laptop,
+      includes: [
+        "Screen & keyboard repair",
+        "Battery & charging issues",
+        "SSD / RAM upgrade",
+        "Chip-level diagnostics",
       ],
-      color: "from-blue-600 to-cyan-500",
     },
     {
-      image: macbookImg,
-      title: "MacBook Repair",
+      title: "Mobile & Tablet Repair",
       description:
-        "Specialized MacBook repairs such as logic board fix, display replacement, keyboard repair & macOS optimization.",
-      features: [
-        "Logic Board Repair",
-        "Battery Service",
-        "Keyboard Replacement",
-        "macOS Installation",
+        "Advanced repair solutions for smartphones and tablets.",
+      price: "₹499",
+      icon: Smartphone,
+      includes: [
+        "OCA glass replacement",
+        "Charging port repair",
+        "Battery replacement",
+        "Speaker & mic issues",
       ],
-      color: "from-blue-600 to-cyan-500",
     },
     {
-      image: printerImg,
-      title: "Printer Repair",
+      title: "Desktop & Gaming PC",
       description:
-        "Complete repair and maintenance for all printers—inkjet, laser, wireless & multifunction.",
-      features: [
-        "Paper Jam Fix",
-        "Ink/Toner Issues",
-        "Cleaning",
-        "Network Setup",
+        "Custom builds, upgrades, and hardware troubleshooting.",
+      price: "₹600",
+      icon: Monitor,
+      includes: [
+        "Hardware upgrades",
+        "Thermal paste service",
+        "Power supply issues",
+        "Performance optimization",
       ],
-      color: "from-blue-600 to-cyan-500",
-    },
-    {
-      image: desktopImg,
-      title: "All-in-One Desktop Repair",
-      description:
-        "Repair and upgrade services for all-in-one desktops including screen, OS issues & performance problems.",
-      features: [
-        "Screen Repair",
-        "Slow System Fix",
-        "Component Upgrade",
-        "Driver Setup",
-      ],
-      color: "from-blue-600 to-cyan-500",
     },
   ];
 
-  const handleLearnMore = (title) => {
-    toast({
-      title: "🚧 Feature Coming Soon!",
-      description: `Detailed information about ${title} will be available soon. Contact us for immediate assistance!`,
-    });
-  };
-
   return (
-    <section
-      id="services"
-      className="py-20 px-4 sm:px-6 lg:px-8 bg-white"
-    >
+    <section className="py-24 px-4 bg-white">
       <div className="max-w-7xl mx-auto">
-        {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <span className="inline-block bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-4 py-2 rounded-full text-sm font-medium mb-4">
-            Our Services
-          </span>
 
+        {/* Header */}
+        <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-            What We{" "}
-            <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
-              Offer
-            </span>
+            Our <span className="text-cyan-500">Repair Services</span>
           </h2>
-
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Professional tech solutions tailored to meet your needs with expert
-            service and support.
+            Transparent pricing, expert technicians, and reliable service for
+            all your devices.
           </p>
-        </motion.div>
+        </div>
 
-        {/* Service Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        {/* Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 50 }}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
-              whileHover={{ y: -10 }}
-              className="relative"
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="rounded-2xl border border-gray-200 shadow-md hover:shadow-xl transition overflow-hidden"
             >
-              <div className="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 p-6 border border-gray-100 h-full flex flex-col">
-
-                {/* Image */}
-                <div className="w-full h-48 rounded-xl relative mb-6 overflow-visible">
-                  <img
-                    src={service.image}
-                    alt={service.title}
-                    className="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500"
-                  />
+              {/* Image Placeholder */}
+              <div className="relative h-52 bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200">
+                <div className="absolute top-4 right-4 bg-white p-3 rounded-full shadow">
+                  <service.icon className="w-6 h-6 text-cyan-500" />
                 </div>
+              </div>
 
-                {/* Title */}
-                <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-blue-800 transition-colors duration-300">
+              {/* Content */}
+              <div className="p-6 flex flex-col h-full">
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">
                   {service.title}
                 </h3>
 
-
-
-
-                {/* Description */}
-                <p className="text-gray-600 mb-6 flex-grow">
+                <p className="text-gray-600 mb-4">
                   {service.description}
                 </p>
 
-                {/* Features */}
+                {/* Includes */}
                 <ul className="space-y-2 mb-6">
-                  {service.features.map((feature, idx) => (
+                  {service.includes.map((item, i) => (
                     <li
-                      key={idx}
-                      className="flex items-center text-sm text-gray-600"
+                      key={i}
+                      className="text-sm text-gray-700 flex items-center"
                     >
-                      <span
-                        className={`w-1.5 h-1.5 bg-gradient-to-br ${service.color} rounded-full mr-2`}
-                      ></span>
-                      {feature}
+                      <span className="w-1.5 h-1.5 bg-cyan-500 rounded-full mr-2" />
+                      {item}
                     </li>
                   ))}
                 </ul>
 
-                {/* Button */}
-                <Button
-                  onClick={() => handleLearnMore(service.title)}
-                  className={`w-full bg-gradient-to-r ${service.color} hover:opacity-90 text-white shadow-lg hover:shadow-xl transition-all duration-300`}
-                >
-                  Learn More
-                </Button>
+                {/* Footer */}
+                <div className="mt-auto flex items-center justify-between">
+                  <p className="text-lg font-bold text-gray-900">
+                    From {service.price}
+                  </p>
+
+                  <button className="flex items-center gap-2 border-2 border-cyan-500 text-cyan-500 px-5 py-2 rounded-lg font-medium hover:bg-cyan-50 transition">
+                    Add to Quote
+                    <ArrowRight className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
             </motion.div>
           ))}
         </div>
+
       </div>
     </section>
-
   );
 };
 

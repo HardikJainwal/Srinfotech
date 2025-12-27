@@ -1,92 +1,93 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Target, Users, TrendingUp, Award } from 'lucide-react';
+import React from "react";
+import { motion } from "framer-motion";
+import { CheckCircle } from "lucide-react";
+import who from "../assets/newpew.jpg"
 
 const AboutUs = () => {
-  const stats = [
-    { icon: Users, value: "500+", label: "Happy Clients" },
-    { icon: Award, value: "10+", label: "Years Experience" },
-    { icon: TrendingUp, value: "98%", label: "Success Rate" },
-    { icon: Target, value: "24/7", label: "Support Available" }
-  ];
-
   return (
-    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#003049]">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Left Content */}
+    <section
+      id="about"
+      className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden"
+    >
+      {/* 🔹 Dark Blue Gradient Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[#050b1f] via-[#0b1635] to-[#020617]" />
+
+      {/* 🔹 Dotted Pattern Overlay */}
+      <div
+        className="absolute inset-0 opacity-[0.15]"
+        style={{
+          backgroundImage:
+            "radial-gradient(#94a3b8 1px, transparent 1px)",
+          backgroundSize: "22px 22px",
+        }}
+      />
+
+      <div className="relative max-w-7xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+
+          {/* LEFT CONTENT */}
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
+            initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            
-            <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-              We’re Laptop Repair Experts in  <span className="bg-gradient-to-r from-blue-500 to-cyan-300 bg-clip-text text-transparent">Gurgaon, Noida & Delhi NCR</span>
-            </h2>
-            <p className="text-lg text-gray-100 mb-6 leading-relaxed">
-              With over 10 years of experience in the tech service industry, TechCare Solutions has been the go-to choice for businesses and individuals across Delhi NCR and Gurgaon. We specialize in providing comprehensive IT solutions that keep your technology running smoothly.
-            </p>
-            <p className="text-lg text-gray-200 mb-8 leading-relaxed">
-              Our team of certified technicians is dedicated to delivering fast, reliable, and affordable services. From laptop repairs to complete CCTV installations, we handle it all with expertise and care.
+            <p className="text-sm tracking-widest text-cyan-400 font-semibold mb-4 uppercase">
+              Who We Are
             </p>
 
-            {/* Stats Grid */}
-            <div className="grid grid-cols-2 gap-6">
-              {stats.map((stat, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 group"
-                >
-                  <div className="flex items-start space-x-4">
-                    <div className="p-3 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-lg group-hover:scale-110 transition-transform duration-300">
-                      {React.createElement(stat.icon, {
-                        className: "w-6 h-6 text-white"
-                      })}
-                    </div>
-                    <div>
-                      <p className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent mb-1">
-                        {stat.value}
-                      </p>
-                      <p className="text-sm text-gray-900">{stat.label}</p>
-                    </div>
-                  </div>
-                </motion.div>
+            <h2 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-6">
+              Technicians You Can <br />
+              Trust With Your Data.
+            </h2>
+
+            <p className="text-gray-300 text-lg leading-relaxed mb-6 max-w-xl">
+              At <span className="text-white font-semibold">TechRevive</span>, we
+              understand that your device is your life. Established in 2015,
+              we bridge the gap between expensive official service centers and
+              unreliable local repair shops.
+            </p>
+
+            <p className="text-gray-400 text-lg leading-relaxed mb-10 max-w-xl">
+              Our ESD-safe lab ensures your sensitive electronics are handled
+              with professional care and complete transparency.
+            </p>
+
+            {/* Trust Points */}
+            <div className="space-y-4 mb-10">
+              {[
+                "No Fix, No Fee Policy",
+                "100% Data Privacy Guarantee",
+                "Free Pickup & Drop in City Limits",
+              ].map((item, index) => (
+                <div key={index} className="flex items-center gap-3">
+                  <CheckCircle className="text-emerald-400 w-6 h-6" />
+                  <span className="text-white text-lg">{item}</span>
+                </div>
               ))}
             </div>
+
+            {/* CTA */}
+            <button className="bg-cyan-500 hover:bg-cyan-600 transition px-8 py-4 rounded-xl text-white font-semibold shadow-lg">
+              Book a Visit
+            </button>
           </motion.div>
 
-          {/* Right Image */}
+          {/* RIGHT IMAGE CARD */}
           <motion.div
-            initial={{ opacity: 0, x: 50 }}
+            initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
             className="relative"
           >
-           <div className="relative">
-  <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-3xl transform -rotate-6 opacity-20"></div>
-
-  <img
-    alt="TechCare Solutions team of expert technicians"
-    className="
-      relative rounded-3xl shadow-2xl w-full 
-      h-[260px] object-cover           /* Mobile */
-      sm:h-[300px]                     /* Tablets */
-      md:h-[350px]                     /* Medium screens */
-      lg:h-[540px]                     /* Large screens */
-    "
-    src="https://images.unsplash.com/photo-1681184025442-1517cb9319c1"
-  />
-</div>
-
-
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-gray-200 to-gray-400 h-[520px]">
+              {/* Replace this with real image later */}
+              
+              <img src={who}></img>
+            </div>
           </motion.div>
+
         </div>
       </div>
     </section>
