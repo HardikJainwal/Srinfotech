@@ -13,6 +13,10 @@ import ServiceLocations from './components/ServiceLocations';
 import Footer from './components/Footer';
 import { Toaster } from './ui/toaster';
 import PricingSection from './components/PricingSection';
+import CTAMarqueeBanner from './components/marqueebanner';
+import FeaturesSection from './components/feature';
+import CTAHeroSection from './components/ctaherosection';
+import TestimonialsSection from './components/Testimonials';
 
 function App() {
   return (
@@ -24,13 +28,17 @@ function App() {
       <div className="min-h-screen bg-gray-50">
         <Navbar />
         <Hero />
-        <Carousel />
+        
         <Services />
         <AboutUs />
         <WhyChooseUs />
+        <CTAMarqueeBanner/>
         <PricingSection/>
-        <Testimonials />
+        <FeaturesSection/>
+        <CTAHeroSection/>
+        <TestimonialsSection/>
         {/* <Gallery /> */}
+        {/* <Carousel /> */}
         <ContactForm />
         <ServiceLocations />
         <Footer />
