@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { Phone, Mail, MapPin, Facebook, Twitter, Instagram, Linkedin, Youtube } from 'lucide-react';
 import { useToast } from '../ui/use-toast';
 import Logo from "../assets/Logo.jpeg"
@@ -45,26 +44,21 @@ const Footer = () => {
         {/* Main Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Company Info */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             <div className="flex items-center space-x-3 mb-4">
-  <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-blue-600 to-cyan-500 p-1">
-    <img 
-      src={Logo}
-      alt="TechCare Logo"
-      className="w-full h-full rounded-md object-cover"
-    />
-  </div>
+              <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-blue-600 to-cyan-500 p-1">
+                <img 
+                  src={Logo}
+                  alt="TechCare Logo"
+                  className="w-full h-full rounded-md object-cover"
+                />
+              </div>
 
-  <div>
-    <span className="text-xl font-bold">SRinfoTech</span>
-    <p className="text-xs text-gray-400">Solutions</p>
-  </div>
-</div>
+              <div>
+                <span className="text-xl font-bold">SRinfoTech</span>
+                <p className="text-xs text-gray-400">Solutions</p>
+              </div>
+            </div>
 
             <p className="text-gray-400 text-sm mb-4">
               Your trusted partner for all tech services. Professional, reliable, and affordable solutions for your technology needs.
@@ -82,15 +76,10 @@ const Footer = () => {
                 </button>
               ))}
             </div>
-          </motion.div>
+          </div>
 
           {/* Quick Links */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-          >
+          <div>
             <span className="text-lg font-bold mb-4 block">Quick Links</span>
             <ul className="space-y-2">
               {quickLinks.map((link, index) => (
@@ -105,15 +94,10 @@ const Footer = () => {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </div>
 
           {/* Services */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
+          <div>
             <span className="text-lg font-bold mb-4 block">Our Services</span>
             <ul className="space-y-2">
               {services.map((service, index) => (
@@ -125,15 +109,10 @@ const Footer = () => {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </div>
 
           {/* Contact Info */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-          >
+          <div>
             <span className="text-lg font-bold mb-4 block">Contact Us</span>
             <div className="space-y-4">
               <div className="flex items-start space-x-3">
@@ -158,17 +137,11 @@ const Footer = () => {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Bottom Bar */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="pt-8 border-t border-gray-700"
-        >
+        <div className="pt-8 border-t border-gray-700">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm text-center md:text-left">
               © {new Date().getFullYear()} TechCare Solutions. All rights reserved.
@@ -182,7 +155,7 @@ const Footer = () => {
               </a>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </footer>
   );

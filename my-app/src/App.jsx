@@ -39,6 +39,7 @@ function App() {
         <TestimonialsSection/>
         {/* <Gallery /> */}
         {/* <Carousel /> */}
+        <CTAMarqueeBanner/>
         <ContactForm />
           <WhyChooseUs />
         <ServiceLocations />
