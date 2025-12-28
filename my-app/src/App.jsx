@@ -31,7 +31,7 @@ function App() {
         
         <Services />
         <AboutUs />
-        <WhyChooseUs />
+      
         <CTAMarqueeBanner/>
         <PricingSection/>
         <FeaturesSection/>
@@ -40,6 +40,7 @@ function App() {
         {/* <Gallery /> */}
         {/* <Carousel /> */}
         <ContactForm />
+          <WhyChooseUs />
         <ServiceLocations />
         <Footer />
         <Toaster />

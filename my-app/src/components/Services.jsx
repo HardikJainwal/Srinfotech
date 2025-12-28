@@ -18,7 +18,7 @@ const MarqueeServices = () => {
     title: "MacBook Repair",
     description:
       "MacBook acting up? We offer expert MacBook repair services—screen replacements, battery swaps, keyboard fixes, and more. Get your MacBook back to peak performance.",
-    icon: Laptop,
+
     image: macbookImg,
     color: "from-blue-500 to-blue-600",
   },
@@ -26,7 +26,7 @@ const MarqueeServices = () => {
     title: "iPhone Repair",
     description:
       "Need an iPhone fix? Screen replacements, battery issues, or water damage—our technicians provide fast and affordable iPhone repairs.",
-    icon: Smartphone,
+
     image: iphoneImg,
     color: "from-purple-500 to-purple-600",
   },
@@ -34,7 +34,7 @@ const MarqueeServices = () => {
     title: "iMac Repair",
     description:
       "Is your iMac running slow or experiencing hardware issues? Our experts provide efficient repairs and upgrades.",
-    icon: Monitor,
+
     image: imacImg,
     color: "from-cyan-500 to-cyan-600",
   },
@@ -42,7 +42,7 @@ const MarqueeServices = () => {
     title: "Desktop Repair",
     description:
       "Desktop slow, freezing, or not powering up? We handle hardware, software, and upgrades with precision.",
-    icon: Monitor,
+  
     image: desktopImg,
     color: "from-pink-500 to-pink-600",
   },
@@ -50,7 +50,7 @@ const MarqueeServices = () => {
     title: "Tablet Repair",
     description:
       "Tablet screen cracked or not responding? Screen replacement, charging port fixes, and battery replacement.",
-    icon: Tablet,
+    
     image: tabletImg,
     color: "from-orange-500 to-orange-600",
   },
@@ -73,15 +73,19 @@ const MarqueeServices = () => {
 
       <div className="relative">
         {/* Gradient overlays for fade effect */}
-        <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-gray-50 via-gray-50 to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-gray-50 via-gray-50 to-transparent z-10 pointer-events-none" />
+{/* Left fade */}
+<div className="absolute left-0 top-0 bottom-0 w-12 sm:w-20 lg:w-32 bg-gradient-to-r from-gray-50 via-gray-50 to-transparent z-10 pointer-events-none" />
+
+{/* Right fade */}
+<div className="absolute right-0 top-0 bottom-0 w-12 sm:w-20 lg:w-32 bg-gradient-to-l from-gray-50 via-gray-50 to-transparent z-10 pointer-events-none" />
+
 
         {/* Marquee container */}
         <div className="marquee-container group">
           <div 
             className="marquee-content"
            style={{
-  animationDuration: "20s",
+
 }}
 
           >
@@ -98,10 +102,7 @@ const MarqueeServices = () => {
                     className="w-full h-full object-center"
                   />
                   
-                  {/* Icon badge */}
-                  <div className="absolute top-4 right-4 bg-white p-3 rounded-full shadow-lg">
-                    <service.icon className="w-6 h-6 text-blue-600" />
-                  </div>
+                 
                 </div>
 
                 {/* Content */}
@@ -125,10 +126,26 @@ const MarqueeServices = () => {
           overflow: hidden;
         }
 
-        .marquee-content {
-          display: flex;
-          animation: marquee 40s linear infinite;
-        }
+   .marquee-content {
+  display: flex;
+  animation: marquee 30s linear infinite; /* Desktop */
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .marquee-content {
+    animation-duration: 20s;
+  }
+}
+
+/* Mobile - noticeably faster */
+@media (max-width: 640px) {
+  .marquee-content {
+    animation-duration: 7s;
+  }
+}
+
+
 
         .marquee-container:hover .marquee-content {
           animation-play-state: paused;
