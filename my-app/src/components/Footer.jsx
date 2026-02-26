@@ -118,8 +118,8 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <Phone className="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-gray-400 text-sm">+91 98765 43210</p>
-                  <p className="text-gray-400 text-sm">+91 87654 32109</p>
+                  <p className="text-gray-400 text-sm">095552 32595</p>
+                  <p className="text-gray-400 text-sm">095552 32595</p>
                 </div>
               </div>
               <div className="flex items-start space-x-3">
@@ -132,8 +132,8 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-gray-400 text-sm">Sector 15, Gurgaon</p>
-                  <p className="text-gray-400 text-sm">Haryana - 122001</p>
+                  <p className="text-gray-400 text-sm">Shop No 3, nr by Communtiy Centre, near govt High school, Sarhaul, Sector 18, Sarhol</p>
+                  <p className="text-gray-400 text-sm"> Gurugram, Haryana 122015</p>
                 </div>
               </div>
             </div>

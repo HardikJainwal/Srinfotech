@@ -18,7 +18,7 @@ const CTAMarqueeBanner = () => {
 
   // Repeat the text multiple times for seamless loop
   const ctaText = "Book Your Device Repair";
-  const phoneText = "Call 9876543210";
+  const phoneText = "Call 095552 32595";
   const repeatedContent = Array(10).fill(null);
 
   return (

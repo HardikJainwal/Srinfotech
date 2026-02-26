@@ -78,7 +78,7 @@ const Navbar = () => {
           <div className="hidden lg:flex items-center space-x-4">
             <div className="flex items-center space-x-2 text-sm">
               <Phone className="w-4 h-4 text-blue-600" />
-              <span className="text-gray-700 font-medium">+91 98765 43210</span>
+              <span className="text-gray-700 font-medium">095552 32595 </span>
             </div>
           </div>
 
@@ -116,7 +116,7 @@ const Navbar = () => {
             <div className="mt-4 pt-4 border-t border-gray-200 px-4">
               <div className="flex items-center space-x-2 text-sm mb-2">
                 <Phone className="w-4 h-4 text-blue-600" />
-                <span className="text-gray-700">+91 98765 43210</span>
+                <span className="text-gray-700">095552 32595</span>
               </div>
               <div className="flex items-center space-x-2 text-sm">
                 <Mail className="w-4 h-4 text-blue-600" />

@@ -39,7 +39,7 @@ const ContactForm = () => {
     {
       icon: Phone,
       title: 'Phone',
-      details: ['+91 98765 43210', '+91 87654 32109'],
+      details: ['095552 32595', '+095552 32595'],
       color: 'from-blue-500 to-blue-600',
       bgColor: 'bg-blue-50',
       iconColor: 'text-blue-600'
@@ -55,7 +55,7 @@ const ContactForm = () => {
     {
       icon: MapPin,
       title: 'Office Location',
-      details: ['Sector 15, Gurgaon', 'Haryana - 122001'],
+      details: ['Shop No 3, near by Communtiy Centre', ' Sector 18, Sarhol Gurugram, Haryana 122015'],
       color: 'from-purple-500 to-purple-600',
       bgColor: 'bg-purple-50',
       iconColor: 'text-purple-600'
@@ -240,7 +240,7 @@ const ContactForm = () => {
                         onBlur={() => setFocusedField(null)}
                         required
                         className="w-full pl-12 pr-4 py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-blue-100 focus:border-blue-500 transition-all duration-200 outline-none bg-gray-50 focus:bg-white"
-                        placeholder="+91 98765 43210"
+                        placeholder="095552 32595"
                       />
                     </div>
                   </div>
