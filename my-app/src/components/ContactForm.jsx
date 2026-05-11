@@ -47,7 +47,7 @@ const ContactForm = () => {
     {
       icon: Mail,
       title: 'Email',
-      details: ['info@techcare.com', 'support@techcare.com'],
+      details: ['Srinfotech30@gmail.com', 'Srinfotech30@gmail.com'],
       color: 'from-cyan-500 to-cyan-600',
       bgColor: 'bg-cyan-50',
       iconColor: 'text-cyan-600'
@@ -74,10 +74,9 @@ const ContactForm = () => {
     'Laptop Repair',
     'Desktop Repair',
     'MacBook Repair',
-    'iPhone Repair',
+    'Printer Repair',
     'iMac Repair',
     'Tablet Repair',
-    'Printer Repair',
     'CCTV Installation',
     'IT Support',
     'Data Recovery',
