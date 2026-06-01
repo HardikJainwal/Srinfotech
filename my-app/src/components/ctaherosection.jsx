@@ -22,11 +22,11 @@ const CTAHeroSection = () => {
             {/* Call Badge */}
             <div className="inline-block mb-6">
               <a
-                href="tel:9088888835"
+                href="tel:9555232595"
                 className="inline-flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white font-bold px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <Phone className="w-5 h-5" />
-                Call 9088888835 Now
+                Call 9555232595 Now
               </a>
             </div>
 

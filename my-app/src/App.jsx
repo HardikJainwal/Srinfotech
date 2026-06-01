@@ -22,7 +22,7 @@ function App() {
   return (
     <>
       <Helmet>
-        <title>TechCare Solutions - Expert Laptop, Printer Repair & IT Support Services</title>
+        <title>SRinfotech Solutions - Expert Laptop, Printer Repair & IT Support Services</title>
         <meta name="description" content="Professional laptop repair, printer repair, CCTV installation, and IT support services in Delhi NCR & Gurgaon. Fast, reliable, and affordable tech solutions for your business." />
       </Helmet>
       <div className="min-h-screen bg-gray-50">

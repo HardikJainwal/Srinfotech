@@ -42,7 +42,7 @@ const AboutUs = () => {
             </h2>
 
             <p className="text-gray-300 text-lg leading-relaxed mb-6 max-w-xl">
-              At <span className="text-white font-semibold">TechRevive</span>, we
+              At <span className="text-white font-semibold">SRinfotech</span>, we
               understand that your device is your life. Established in 2015,
               we bridge the gap between expensive official service centers and
               unreliable local repair shops.
@@ -68,9 +68,9 @@ const AboutUs = () => {
             </div>
 
             {/* CTA */}
-            <button className="bg-cyan-500 hover:bg-cyan-600 transition px-8 py-4 rounded-xl text-white font-semibold shadow-lg">
+            {/* <button className="bg-cyan-500 hover:bg-cyan-600 transition px-8 py-4 rounded-xl text-white font-semibold shadow-lg">
               Book a Visit
-            </button>
+            </button> */}
           </motion.div>
 
           {/* RIGHT IMAGE CARD */}

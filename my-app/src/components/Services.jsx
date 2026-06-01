@@ -6,6 +6,10 @@ import imacImg from "../assets/imacrepair.jpg";
 import desktopImg from "../assets/desktoprepair.jpg";
 import tabletImg from "../assets/mobilerepair.jpg";
 import iwatchImg from "../assets/iwatchrepair.jpg";
+import printer from "../assets/img3.png";
+import ink from "../assets/ink.jpg"
+import camera from "../assets/camera.jpg"
+import cpu from "../assets/img4.png";
 
 const MarqueeServices = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -15,24 +19,24 @@ const MarqueeServices = () => {
 
   const services = [
     {
-      title: "MacBook Repair",
+      title: "Printer Repair",
       description:
         "MacBook acting up? We offer expert MacBook repair services—screen replacements, battery swaps, keyboard fixes, and more. Get your MacBook back to peak performance.",
-      image: macbookImg,
+      image: printer,
       color: "from-blue-500 to-blue-600",
     },
     {
-      title: "iPhone Repair",
+      title: "Ink Replacement",
       description:
         "Need an iPhone fix? Screen replacements, battery issues, or water damage—our technicians provide fast and affordable iPhone repairs.",
-      image: iphoneImg,
+      image: ink,
       color: "from-purple-500 to-purple-600",
     },
     {
-      title: "iMac Repair",
+      title: "Camera Repair",
       description:
         "Is your iMac running slow or experiencing hardware issues? Our experts provide efficient repairs and upgrades.",
-      image: imacImg,
+      image: camera,
       color: "from-cyan-500 to-cyan-600",
     },
     {
@@ -43,10 +47,10 @@ const MarqueeServices = () => {
       color: "from-pink-500 to-pink-600",
     },
     {
-      title: "Tablet Repair",
+      title: "CPU Repair",
       description:
         "Tablet screen cracked or not responding? Screen replacement, charging port fixes, and battery replacement.",
-      image: tabletImg,
+      image: cpu,
       color: "from-orange-500 to-orange-600",
     },
   ];
