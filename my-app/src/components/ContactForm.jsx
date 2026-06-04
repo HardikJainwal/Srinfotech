@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Button } from '../ui/button';
 import { Phone, Mail, MapPin, Send, Clock, CheckCircle2, User, MessageSquare } from 'lucide-react';
 import { useToast } from '../ui/toast';
+import emailjs from '@emailjs/browser';
 
 const ContactForm = () => {
   const { toast } = useToast();
@@ -25,14 +26,47 @@ const ContactForm = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    // Simulate API call
-    setTimeout(() => {
-      setIsSubmitting(false);
+
+    // Build the message with phone number included
+    const messageWithPhone = formData.phone
+      ? `Phone: ${formData.phone}\n\n${formData.message}`
+      : formData.message;
+
+    const templateParams = {
+      name: formData.name,
+      email: formData.email,
+      title: formData.service,
+      message: messageWithPhone,
+    };
+
+    try {
+      await emailjs.send(
+        'service_lqkt2lo',
+        'template_30a3mug',
+        templateParams,
+        '34TZzB2obOBd3nDTN'
+      );
+
       toast({
-        title: "🚧 This feature isn't implemented yet—but don't worry! You can request it in your next prompt! 🚀",
+        title: "✅ Message sent successfully! We'll get back to you within 24 hours.",
       });
-    }, 1500);
+
+      // Reset form
+      setFormData({
+        name: '',
+        email: '',
+        phone: '',
+        service: '',
+        message: '',
+      });
+    } catch (error) {
+      console.error('EmailJS Error:', error);
+      toast({
+        title: "❌ Failed to send message. Please try again or call us directly.",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const contactInfo = [

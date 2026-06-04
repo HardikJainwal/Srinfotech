@@ -21,35 +21,35 @@ const MarqueeServices = () => {
     {
       title: "Printer Repair",
       description:
-        "MacBook acting up? We offer expert MacBook repair services—screen replacements, battery swaps, keyboard fixes, and more. Get your MacBook back to peak performance.",
+        "Printer not working? We fix all types of printers—laser, inkjet, and multifunction. From paper jams and connectivity issues to print head repairs, we'll get your printer running like new.",
       image: printer,
       color: "from-blue-500 to-blue-600",
     },
     {
       title: "Ink Replacement",
       description:
-        "Need an iPhone fix? Screen replacements, battery issues, or water damage—our technicians provide fast and affordable iPhone repairs.",
+        "Running low on ink or toner? We provide genuine and compatible ink & toner replacements for all major printer brands. Quick refills and cartridge replacements at affordable prices.",
       image: ink,
       color: "from-purple-500 to-purple-600",
     },
     {
       title: "Camera Repair",
       description:
-        "Is your iMac running slow or experiencing hardware issues? Our experts provide efficient repairs and upgrades.",
+        "Camera not focusing or lens damaged? We repair DSLR, mirrorless, and security cameras—lens fixes, sensor cleaning, shutter repairs, and more to restore your camera's performance.",
       image: camera,
       color: "from-cyan-500 to-cyan-600",
     },
     {
       title: "Desktop Repair",
       description:
-        "Desktop slow, freezing, or not powering up? We handle hardware, software, and upgrades with precision.",
+        "Desktop slow, freezing, or not powering up? We handle hardware upgrades, motherboard repairs, software troubleshooting, and virus removal with precision and care.",
       image: desktopImg,
       color: "from-pink-500 to-pink-600",
     },
     {
       title: "CPU Repair",
       description:
-        "Tablet screen cracked or not responding? Screen replacement, charging port fixes, and battery replacement.",
+        "CPU overheating or crashing? Our experts diagnose and fix processor issues, thermal paste replacement, fan repairs, and performance optimization to keep your system cool and fast.",
       image: cpu,
       color: "from-orange-500 to-orange-600",
     },
